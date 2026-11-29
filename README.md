@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>24,001</h3><sub>open nursing jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-29</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>23,642</h3><sub>open nursing jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-29</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-11-29 04:19 UTC</sub>
+<sub>Snapshot 2026-11-29 08:17 UTC</sub>
 
 </div>
 
@@ -50,7 +50,7 @@ For RNs, LPNs, NPs, and more, this list is a fresh slice of nursing jobs taken f
 
 ## Open jobs
 
-**24,001 open nursing jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-29 04:19 UTC.** Apply links go to the employer's career page or hiring system.
+**23,642 open nursing jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-29 08:17 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
@@ -63,6 +63,7 @@ For RNs, LPNs, NPs, and more, this list is a fresh slice of nursing jobs taken f
 | Registered Nurse, Pediatric Intensive Care Unit, 36 Hours (Days/Nights) | bmc | Boston |  | 2026-11-28 | [Apply](https://bmc.wd1.myworkdayjobs.com/en-US/bmc/job/Boston/Registered-Nurse--Pediatric-Intensive-Care-Unit--36-Hours--Days-Nights-_50835) |
 | Nurse Navigator Pulmonary and Critical Care | bhs | Elizabethtown, KY |  | 2026-11-28 | [Apply](https://bhs.wd1.myworkdayjobs.com/en-US/careers/job/Elizabethtown-KY/Nurse-Navigator-Pulmonary-and-Critical-Care_R26110336) |
 | Nurse Practitioner | CVS Health | 5 Locations |  | 2026-11-28 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/HI---Aiea/Nurse-Practitioner_R1116056) |
+| Pre-Op / PACU - Registered Nurse | The Orthopedic Institute of Pennsylvania | Camp Hill, PA |  | 2026-11-27 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3210594) |
 | Registered Nurse (RN), Psych Unit DH, Nights | Danbury Hospital | Danbury, CT, United States |  | 2026-11-27 | [Apply](https://jobs.jobvite.com/nuvance/job/oVgDAfw8) |
 | Registered Nurse (RN), Pediatrics, Part Time Evening Night | Danbury Hospital | Danbury, CT, United States |  | 2026-11-27 | [Apply](https://jobs.jobvite.com/nuvance/job/oFORAfwE) |
 | Registered Nurse (RN), General Medicine SH, Night shift (Welcome to new graduat... | Sharon Hospital | Sharon, CT, United States |  | 2026-11-27 | [Apply](https://jobs.jobvite.com/nuvance/job/oi94AfwP) |
@@ -82,6 +83,7 @@ For RNs, LPNs, NPs, and more, this list is a fresh slice of nursing jobs taken f
 | Registered Nurse (RN) - Ambulatory- Urology | Northwell Health | Sleepy Hollow, Westchester, United States |  | 2026-11-27 | [Apply](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/203603) |
 | Registered Nurse (RN) - Med Surge | Northwell Health | New York, New York, United States |  | 2026-11-27 | [Apply](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/203216) |
 | Registered Nurse (RN) - Med Surge Part time | Northwell Health | New York, New York, United States |  | 2026-11-27 | [Apply](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/203113) |
+| Piercing Studio Nurse | heyrowan | Tampa, FL |  | 2026-11-27 | [Apply](https://jobs.lever.co/heyrowan/98a38ead-d3e9-4a65-9060-1c4b142ede55) |
 | RN Every Other Weekend Supervisor | Presbyterian Communities of South Carolina | Summerville, SC |  | 2026-11-27 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695779) |
 | Home Health Registered Nurse - Saginaw, MI | optimalcare | Saginaw, MI |  | 2026-11-27 | [Apply](https://job-boards.greenhouse.io/optimalcare/jobs/5495484008) |
 | Home Health Registered Nurse - Alma, MI | optimalcare | Alma, MI |  | 2026-11-27 | [Apply](https://job-boards.greenhouse.io/optimalcare/jobs/5495432008) |
@@ -158,6 +160,8 @@ For RNs, LPNs, NPs, and more, this list is a fresh slice of nursing jobs taken f
 | Nursing Supervisor Full-Time Night Shift | Exalt Health Rehabilitation Conroe LLC | Conroe, TX |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4691990) |
 | Registered Nurse Full-Time Night Shift | Exalt Health Rehabilitation Conroe LLC | Conroe, TX |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4691971) |
 | Registered Nurse PRN Day Shift | Exalt Health Rehabilitation Conroe LLC | Conroe, TX |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4691165) |
+| Extended Hours RN PRN nights | Ohio’s Hospice | Dayton, OH, US |  | 2026-11-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=140f9098-09cf-4d49-bea8-f68efa61f79e&ccId=19000101_000001&jobId=600030&lang=en_US&source=CC2) |
+| RN Unit Leader | Ohio’s Hospice | Columbus, OH, US |  | 2026-11-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=140f9098-09cf-4d49-bea8-f68efa61f79e&ccId=19000101_000001&jobId=600661&lang=en_US&source=CC2) |
 | Licensed Practical Nurse (LPN) / Registered Nurse (RN) – Pediatric Home Health | Angels of Care Pediatric Home Health | Dyersburg, TN, United States |  | 2026-11-25 | [Apply](https://jobs.jobvite.com/angelsofcare/job/oRd9Bfwy) |
 | Licensed Practical Nurse (LPN) / Registered Nurse (RN) – Pediatric Home Health | Angels of Care Pediatric Home Health | Memphis, TN, United States |  | 2026-11-25 | [Apply](https://jobs.jobvite.com/angelsofcare/job/oQd9Bfwx) |
 | Licensed Practical Nurse (LPN) / Registered Nurse (RN) – Private Duty Pediatric... | Angels of Care Pediatric Home Health | Mount Pleasant, SC, United States |  | 2026-11-25 | [Apply](https://jobs.jobvite.com/angelsofcare/job/oF79Bfwg) |
@@ -201,10 +205,6 @@ For RNs, LPNs, NPs, and more, this list is a fresh slice of nursing jobs taken f
 | Full Time Hospice Licensed Vocational Nurse, LVN (AM) | silverado | Houston, Texas |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/silverado/jobs/5308766007) |
 | Director of Nursing | SpectrumRetirementCommunities | Gilbert, AZ, US |  | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/SpectrumRetirementCommunities/3743990017092746) |
 | Endocrinology Nurse Practitioner/ Physician Assistant | medelitellc | Lakeland, FL |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/medelitellc/jobs/5494675008) |
-| Part-Time Weekend RN - Rhode Island | daymarkhealth | Remote |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/daymarkhealth/jobs/5493830008) |
-| Phase 1 Clinical Research Coordinator II/III (Registered Nurse) | arizonaliverhealth | Chandler, AZ |  | 2026-11-25 | [Apply](https://azliver.com/careers-all-open-positions/?gh_jid=5494727008) |
-| Registered Nurse-Med/Surg .75 FTE Weekend Package Nights | waverlyhealthcenter | Waverly, IA |  | 2026-11-25 | [Apply](https://waverlyhealthcenter.wd12.myworkdayjobs.com/en-US/whc/job/Waverly-IA/Registered-Nurse-Med-Surg-75-FTE-Weekend-Package-Nights_JR100464) |
-| Registered Nurse | aoncology | 2 Locations |  | 2026-11-25 | [Apply](https://aoncology.wd12.myworkdayjobs.com/en-US/aoncology_careers/job/US-GA-Cumming/Registered-Nurse_JR7803) |
 <!-- JOBS_TABLE_END -->
 
 <details>
