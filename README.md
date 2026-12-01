@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>24,083</h3><sub>open nursing jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-01</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>24,281</h3><sub>open nursing jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-01</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-12-01 12:17 UTC</sub>
+<sub>Snapshot 2026-12-01 16:18 UTC</sub>
 
 </div>
 
@@ -50,11 +50,58 @@ For RNs, LPNs, NPs, and more, this list is a fresh slice of nursing jobs taken f
 
 ## Open jobs
 
-**24,083 open nursing jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-01 12:17 UTC.** Apply links go to the employer's career page or hiring system.
+**24,281 open nursing jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-01 16:18 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| LPN-Atlanta, GA | Central Florida Inpatient Medicine | Atlanta, GA, US |  | 2026-12-01 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3de9f871-2eec-40a9-95e1-459b1e9b8c2a&ccId=19000101_000001&jobId=576315&lang=en_US&source=CC2) |
+| CNA – Skilled Nursing | uvmhealth | Malone, NY |  | 2026-12-01 | [Apply](https://uvmhealth.wd1.myworkdayjobs.com/en-US/ahmc/job/Malone-NY/CNA---Skilled-Nursing_R0091877-1) |
+| LPN – Skilled Nursing | uvmhealth | Malone, NY |  | 2026-12-01 | [Apply](https://uvmhealth.wd1.myworkdayjobs.com/en-US/ahmc/job/Malone-NY/LPN---Skilled-Nursing_R0092057-1) |
+| Registered Nurse (RN) - Birth & Women's Care Center | saukprairiehealthcare | Hospital Campus - Prairie du Sac, WI |  | 2026-12-01 | [Apply](https://saukprairiehealthcare.wd12.myworkdayjobs.com/en-US/sauk_prairie_healthcare_careers/job/Hospital-Campus---Prairie-du-Sac-WI/Registered-Nurse--RN----Birth---Women-s-Care-Center_JR100728) |
+| RN Case Management Coordinator (SC, NC, GA) | ourhrconnect | W@H South Carolina |  | 2026-12-01 | [Apply](https://ourhrconnect.wd501.myworkdayjobs.com/en-US/scblues/job/WH-South-Carolina/RN-Case-Management-Coordinator--SC--NC--GA-_R1053291) |
+| Pre-Admissions Nurse | boystown | Omaha, NE |  | 2026-12-01 | [Apply](https://boystown.wd1.myworkdayjobs.com/en-US/boystowncareers/job/Omaha-NE/Pre-Admissions-Nurse_REQ-2026-9621-1) |
+| Registered Nurse- FT Nights - 7B CVICU | gmh | Main Grady Campus (Downtown Atlanta) |  | 2026-12-01 | [Apply](https://gmh.wd12.myworkdayjobs.com/en-US/external_careers/job/Main-Grady-Campus-Downtown-Atlanta/Registered-Nurse--FT-Nights---7B-CVICU_R26004778) |
+| Registered Nurse (RN) - Clinical Express Admission Department - Day/Evening | christianacare | Newark, DE |  | 2026-12-01 | [Apply](https://christianacare.wd5.myworkdayjobs.com/en-US/cchs/job/Newark-DE/Registered-Nurse--RN----Clinical-Express-Admission-Department---Day-Evening_JR95058) |
+| Nurse Practitioner, Urogynecology Practice, Newark/Smyrna, DE | christianacare | Newark, DE |  | 2026-12-01 | [Apply](https://christianacare.wd5.myworkdayjobs.com/en-US/cchs/job/Newark-DE/Nurse-Practitioner--Urogynecology-Practice--Newark--DE_JR82876) |
+| Nurse Practitioner or Physician Assistant Urgent Care Bonus $15,000 | gohealthuc | Cromwell - Cromwell, CT |  | 2026-12-01 | [Apply](https://gohealthuc.wd12.myworkdayjobs.com/en-US/external/job/Cromwell---Cromwell-CT/Nurse-Practitioner-or-Physician-Assistant-Urgent-Care-Bonus--15-000_JR113404-1) |
+| Urgent Care Physician Assistant or Nurse Practitioner $13,500 Sign On Bonus | gohealthuc | Torrington - Torrington, CT |  | 2026-12-01 | [Apply](https://gohealthuc.wd12.myworkdayjobs.com/en-US/external/job/Torrington---Torrington-CT/Urgent-Care-Physician-Assistant-or-Nurse-Practitioner---13-500-Sign-On-Bonus_JR113405-1) |
+| Staff Nurse - Methadone Maintenance Clinic / 0.8 FTE / Days | nyuhs | Binghamton, NY |  | 2026-12-01 | [Apply](https://nyuhs.wd12.myworkdayjobs.com/en-US/nyuhscareers1/job/Binghamton-NY/Staff-Nurse---Methadone-Maintenance-Clinic---08-FTE---Days_R0000017537-1) |
+| RN Operating Room | honorhealth |  |  | 2026-12-01 | [Apply](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/John-C-Lincoln---250-E-Dunlap-Ave-Phoenix-AZ-85020/RN-Operating-Room_JR11632-1) |
+| Field-Based Home Infusion Nurse, Part-Time – Accredo-Cedar Rapids, IA | cigna | 2 Locations |  | 2026-12-01 | [Apply](https://cigna.wd5.myworkdayjobs.com/en-US/cignacareers/job/United-States-Work-at-Home/Field-Based-Home-Infusion-Nurse--Part-Time---Accredo-Cedar-Rapids--IA_26014410) |
+| Home Infusion Nurse, Per Diem - Accredo - Phoenix, AZ | cigna | Phoenix, AZ |  | 2026-12-01 | [Apply](https://cigna.wd5.myworkdayjobs.com/en-US/cignacareers/job/Phoenix-AZ/Home-Infusion-Nurse--Per-Diem---Accredo---Phoenix--AZ_26014399) |
+| RN - Trauma PCU | carilionclinic | Roanoke, Virginia |  | 2026-12-01 | [Apply](https://carilionclinic.wd12.myworkdayjobs.com/en-US/external_careers/job/Roanoke-Virginia/RN---Trauma-PCU_R162690-1) |
+| RN - Neuro ICU | carilionclinic | Roanoke, Virginia |  | 2026-12-01 | [Apply](https://carilionclinic.wd12.myworkdayjobs.com/en-US/external_careers/job/Roanoke-Virginia/RN---Neuro-ICU_R162871) |
+| Registered Nurse RN New Grad Medical ICU | bannerhealth | BUMC Tucson (1625 N Campbell Ave) |  | 2026-12-01 | [Apply](https://bannerhealth.wd108.myworkdayjobs.com/en-US/careers/job/BUMC-Tucson-1625-N-Campbell-Ave/Registered-Nurse-RN-New-Grad-Medical-ICU_R4461953-1) |
+| Registered Nurse (RN) - Care Manager - Springfield Regional Medical Center | easyservice | Springfield, OH |  | 2026-12-01 | [Apply](https://easyservice.wd5.myworkdayjobs.com/en-US/mercyhealthcareers/job/Springfield-OH/Registered-Nurse--RN----Care-Manager---Springfield-Regional-Medical-Center_R293179-1) |
+| RN Mother-Baby FT Nights | bhs | Paducah, KY |  | 2026-12-01 | [Apply](https://bhs.wd1.myworkdayjobs.com/en-US/careers/job/Paducah-KY/RN-Mother-Baby-FT-Nights_R26109990) |
+| RN LDR FT Nights | bhs | Paducah, KY |  | 2026-12-01 | [Apply](https://bhs.wd1.myworkdayjobs.com/en-US/careers/job/Paducah-KY/RN_R26109991) |
+| Director of Nursing | freseniusmedicalcare | Silver Spring, MD, USA |  | 2026-12-01 | [Apply](https://freseniusmedicalcare.wd3.myworkdayjobs.com/en-US/fme/job/Silver-Spring-MD-USA/Director-of-Nursing_R0278526) |
+| Outpatient Registered Nurse - RN | freseniusmedicalcare | Saint Peters, MO |  | 2026-12-01 | [Apply](https://freseniusmedicalcare.wd3.myworkdayjobs.com/en-US/fme/job/Saint-Peters-MO/Outpatient-Registered-Nurse---RN_R0266619) |
+| Outpatient Registered Nurse - RN | freseniusmedicalcare | Du Quoin, IL |  | 2026-12-01 | [Apply](https://freseniusmedicalcare.wd3.myworkdayjobs.com/en-US/fme/job/Du-Quoin-IL/Outpatient-Registered-Nurse---RN_R0272512) |
+| Director of Nursing | pacs |  |  | 2026-12-01 | [Apply](https://pacs.wd108.myworkdayjobs.com/en-US/pacs/job/The-Park-In-Plano/Director-of-Nursing_JR191651) |
+| RN Long Term Care (LTC) | Sanford Health | IA, West Union |  | 2026-12-01 | [Apply](https://sanford.wd5.myworkdayjobs.com/en-US/SanfordHealth/job/IA-West-Union/RN-Long-Term-Care--LTC-_R-0283128) |
+| RN - Registered Nurse - PRN | Sanford Health | MN, Pine River |  | 2026-12-01 | [Apply](https://sanford.wd5.myworkdayjobs.com/en-US/SanfordHealth/job/MN-Pine-River/RN---Registered-Nurse---PRN_R-0275381) |
+| Nurse Practitoner | CVS Health | MA - Medfield |  | 2026-12-01 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/MA---Medfield/Nurse-Practitoner_R1110990) |
+| Case Manager RN | CVS Health | PA - Work from home |  | 2026-12-01 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/PA---Work-from-home/Case-Manager-RN_R1094372) |
+| In-Home Nurse Practitioner or Physician Assistant Per Diem - Lancaster | CVS Health | PA - Lancaster |  | 2026-12-01 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/PA---Lancaster/In-Home-Nurse-Practitioner-or-Physician-Assistant-Per-Diem---Lancaster_R0827860) |
+| Registered Nurse (RN) / Endo | Avera Health | Aberdeen, SD |  | 2026-12-01 | [Apply](https://avera.wd5.myworkdayjobs.com/en-US/avera-careers/job/Aberdeen-SD/Registered-Nurse--RN----Endo_R-260032116) |
+| Neuroscience Stepdown RN FT Nights | Jefferson Health | Philadelphia, PA |  | 2026-12-01 | [Apply](https://jeffersonhealth.wd5.myworkdayjobs.com/en-US/ThomasJeffersonExternal/job/Philadelphia-PA/Neuroscience-Stepdown-RN-FT-Nights_REQ-0040718-2) |
+| Associate Chief Nursing Informatics Officer of Nursing Technology | Jefferson Health | Montgomery County, PA |  | 2026-12-01 | [Apply](https://jeffersonhealth.wd5.myworkdayjobs.com/en-US/ThomasJeffersonExternal/job/Montgomery-County-PA/Associate-Chief-Nursing-Informatics-Officer-of-Nursing-Technology_REQ-0041162-2) |
+| Registered Nurse - Labor & Delivery | UVM Health Network | Burlington, VT |  | 2026-12-01 | [Apply](https://uvmhealth.wd1.myworkdayjobs.com/en-US/External/job/Burlington-VT/Registered-Nurse---Labor---Delivery_R0086757-1) |
+| RN or LPN PRN Day | the858emily123program | 41 Perimeter Center East, Suite 250 Dunwoody, GA 30346 |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/the858emily123program/jobs/5496301008) |
+| Director of Health and Wellness - RN License Required | SeniorLifestyle1 | Cherry Hill Township, NJ, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/SeniorLifestyle1/744000164593499) |
+| Registered Nurse-Medical Inpatient Part Time Nights | Northwestern Memorial Healthcare | Lake Forest, IL, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164564909) |
+| Registered Nurse-Mother/Baby Full Time Nights Sign On Bonus Eligible | Northwestern Memorial Healthcare | Lake Forest, IL, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164566199) |
+| Registered Nurse-Special Care Nursery Part Time Nights Sign On Bonus Eligible | Northwestern Memorial Healthcare | Lake Forest, IL, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164570079) |
+| Registered Nurse - Hospice | Munson Healthcare | Grayling, Michigan, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017151556) |
+| Registered Nurse or Graduate Nurse - Maternity - FT Days | Munson Healthcare | Traverse City, Michigan, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017153846) |
+| Registered Nurse or Graduate Nurse - Maternity - Full Time Days | Munson Healthcare | Traverse City, Michigan, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017153697) |
+| Registered Nurse, RN- Hospice Case Manager, Full time | bayada | Saint Johnsbury, VT 05819 / 44.422548109 / -72.007849857 |  | 2026-12-01 | [Apply](https://jobs.bayada.com/en/jobs?gh_jid=8967016002) |
+| Registered Nurse, RN- Hospice Case Manager, Full time | bayada | Norwich, VT 05055 / 43.739770523 / -72.304325507 |  | 2026-12-01 | [Apply](https://jobs.bayada.com/en/jobs?gh_jid=8966945002) |
+| Registered Nurse, RN- Hospice Case Manager, Full time | bayada | Saint Albans, VT 05478 / 44.807073526 / -73.091454553 |  | 2026-12-01 | [Apply](https://jobs.bayada.com/en/jobs?gh_jid=8966990002) |
+| Care Coordinator, RN (SNBC) | bluestone | Brooklyn Park, MN |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/bluestone/jobs/4527138009) |
+| Certified Nurse Practitioner - all life span | aspirehealthalliance | Quincy, MA |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/aspirehealthalliance/jobs/4528564009) |
 | Licensed Practical Nurse (Pediatrics) | Northwell Health | New Hyde Park, Nassau, United States |  | 2026-12-01 | [Apply](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/189534) |
 | Hospice Care Registered Nurse - Fee for Service | Northwell Health | Manhasset, Nassau, United States |  | 2026-12-01 | [Apply](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/187675) |
 | Hospice Care Registered Nurse - Fee for Service | Northwell Health | Riverhead, Suffolk, United States |  | 2026-12-01 | [Apply](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/187685) |
@@ -66,10 +113,6 @@ For RNs, LPNs, NPs, and more, this list is a fresh slice of nursing jobs taken f
 | Surgical Physician Assistant / Nurse Practitioner | albanymed | 43 New Scotland Avenue Albany, NY 12208 |  | 2026-12-01 | [Apply](https://albanymed.wd5.myworkdayjobs.com/en-US/albany_med/job/43-New-Scotland-Avenue-Albany-NY-12208/Surgical-Physician-Assistant---Nurse-Practitioner_72199) |
 | Physician Assistant / Nurse Practitioner EmUrgentCare | albanymed | 11835 Route 9W Coxaskie, NY 12192 |  | 2026-12-01 | [Apply](https://albanymed.wd5.myworkdayjobs.com/en-US/albany_med/job/11835-Route-9W-Coxaskie-NY-12192/Physician-Assistant---Nurse-Practitioner-EmUrgentCare_72224-1) |
 | RN - Wheaton Acute Care - PRN | Sanford Health | MN, Wheaton |  | 2026-12-01 | [Apply](https://sanford.wd5.myworkdayjobs.com/en-US/SanfordHealth/job/MN-Wheaton/RN---Wheaton-Acute-Care---PRN_R-0282802) |
-| RN - Pediatric Infusion Center | Sanford Health | ND, Fargo |  | 2026-12-01 | [Apply](https://sanford.wd5.myworkdayjobs.com/en-US/SanfordHealth/job/ND-Fargo/RN---Pediatric-Infusion-Center_R-0283044) |
-| Nurse Practitioner, Family Medicine | Sanford Health | WI, Menomonie |  | 2026-12-01 | [Apply](https://sanford.wd5.myworkdayjobs.com/en-US/SanfordHealth/job/WI-Menomonie/Nurse-Practitioner--Family-Medicine_R-0276199-1) |
-| In-Home Nurse Practitioner or Physician Assistant Full Time - Rappahannock | CVS Health | VA - Washington |  | 2026-12-01 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/VA---Washington/In-Home-Nurse-Practitioner-or-Physician-Assistant-Full-Time---Rappahannock_R0827978) |
-| Staff Nurse - Interventional Radiology Full Time Days | Northwestern Memorial Healthcare | McHenry, IL, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164432335) |
 | LVN Case Manager – Transitions of Care (Remote / Temporary Position) | alignmenthealthcare | Anywhere in the U.S. |  | 2026-12-01 | [Apply](https://alignmenthealthcare.wd12.myworkdayjobs.com/en-US/ahc_external/job/Anywhere-in-the-US/LVN-Case-Manager---Transitions-of-Care--Remote---Temporary-Position-_R2871) |
 | Registered Nurse Triage | aoncology | US-AR-Hot Springs |  | 2026-12-01 | [Apply](https://aoncology.wd12.myworkdayjobs.com/en-US/aoncology_careers/job/US-AR-Hot-Springs/Registered-Nurse-Triage_JR7836) |
 | Registered Nurse (RN), PRN/Resource- $45/hour | maryfreebed | Grand Rapids, MI |  | 2026-12-01 | [Apply](https://maryfreebed.wd12.myworkdayjobs.com/en-US/mfb/job/Grand-Rapids-MI/Registered-Nurse--RN---PRN-Resource---45-hour_JB103612) |
@@ -80,22 +123,17 @@ For RNs, LPNs, NPs, and more, this list is a fresh slice of nursing jobs taken f
 | Registered Nurse (RN), Urogynecology | utaustin | AUSTIN, TX |  | 2026-12-01 | [Apply](https://utaustin.wd1.myworkdayjobs.com/en-US/utstaff/job/AUSTIN-TX/Registered-Nurse--RN---Urogynecology_R_00050203) |
 | RN Tele Advanced Cardiac Care - New Grads May Apply | honorhealth |  |  | 2026-12-01 | [Apply](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Osborn-Medical-Center---7400-E-Osborn-Rd-Scottsdale-AZ-85251/RN-Tele-Advanced-Cardiac-Care---New-Grads-May-Apply_JR13815) |
 | RN PreOp PACU | honorhealth |  |  | 2026-12-01 | [Apply](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Osborn-Medical-Center---7400-E-Osborn-Rd-Scottsdale-AZ-85251/RN-PreOp-PACU_JR14016) |
-| RN PreOp PACU Nights | honorhealth |  |  | 2026-12-01 | [Apply](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Osborn-Medical-Center---7400-E-Osborn-Rd-Scottsdale-AZ-85251/RN-PreOp-PACU-Nights_JR14019) |
 | Operating Room Associate Director Registered Nurse RN | bannerhealth | BUMC Tucson (1625 N Campbell Ave) |  | 2026-12-01 | [Apply](https://bannerhealth.wd108.myworkdayjobs.com/en-US/careers/job/BUMC-Tucson-1625-N-Campbell-Ave/Operating-Room-Associate-Director-Registered-Nurse-RN_R4462317) |
 | Registered Nurse RN Dialysis | bannerhealth | BUMC Tucson (1625 N Campbell Ave) |  | 2026-12-01 | [Apply](https://bannerhealth.wd108.myworkdayjobs.com/en-US/careers/job/BUMC-Tucson-1625-N-Campbell-Ave/Registered-Nurse-RN-Dialysis_R4461959-1) |
 | Licensed Practical Nurse (LPN) - Mechanicsburg Women’s Health | easyservice | Urbana, OH |  | 2026-12-01 | [Apply](https://easyservice.wd5.myworkdayjobs.com/en-US/mercyhealthcareers/job/Urbana-OH/Licensed-Practical-Nurse--LPN----Mechanicsburg-Women-s-Health_R293938) |
 | Registered Nurse (RN) New Grad Critical Care Float Pool - Lourdes Hospital | easyservice | Paducah, KY |  | 2026-12-01 | [Apply](https://easyservice.wd5.myworkdayjobs.com/en-US/mercyhealthcareers/job/Paducah-KY/New-Grad-Registered-Nurse--RN----Lourdes-Hospital_R280869) |
 | Nurse Manager Outpatient Nursing Services and Short Stay Unit | bhs | Elizabethtown, KY |  | 2026-12-01 | [Apply](https://bhs.wd1.myworkdayjobs.com/en-US/careers/job/Elizabethtown-KY/Nurse-Manager-Outpatient-Nursing-Services-and-Short-Stay-Unit_R26104055) |
-| Outpatient Registered Nurse - RN | freseniusmedicalcare | Milwaukee, WI |  | 2026-12-01 | [Apply](https://freseniusmedicalcare.wd3.myworkdayjobs.com/en-US/fme/job/Milwaukee-WI/Outpatient-Registered-Nurse---RN_R0279161) |
-| Outpatient Registered Nurse - RN | freseniusmedicalcare | Jacksonville, FL |  | 2026-12-01 | [Apply](https://freseniusmedicalcare.wd3.myworkdayjobs.com/en-US/fme/job/Jacksonville-FL/Outpatient-Registered-Nurse---RN_R0279185) |
-| Outpatient Registered Nurse - RN | freseniusmedicalcare | Gainesville, FL |  | 2026-12-01 | [Apply](https://freseniusmedicalcare.wd3.myworkdayjobs.com/en-US/fme/job/Gainesville-FL/Outpatient-Registered-Nurse---RN_R0278555) |
 | RN - Full-Time | pacs |  |  | 2026-12-01 | [Apply](https://pacs.wd108.myworkdayjobs.com/en-US/pacs/job/Rehabilitation-And-Healthcare-Center-Of-Tampa/RN---Full-Time_JR184670) |
-| Nurse Practitioner- NP- Primary Care | CVS Health | OH - Upper Arlington |  | 2026-12-01 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/OH---Upper-Arlington/Nurse-Practitioner--NP--Primary-Care_R1112936) |
-| Nurse Practitioner- NP- Primary Care | CVS Health | OH - Beavercreek |  | 2026-12-01 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/OH---Beavercreek/Nurse-Practitioner--NP--Primary-Care_R1112921) |
 | Registered Nurse (RN) / ICU | Avera Health | Yankton, SD |  | 2026-12-01 | [Apply](https://avera.wd5.myworkdayjobs.com/en-US/avera-careers/job/Yankton-SD/Registered-Nurse--RN----ICU_R-260032243) |
 | Registered Nurse (RN) - Emergency Department | Avera Health | Spirit Lake, IA |  | 2026-12-01 | [Apply](https://avera.wd5.myworkdayjobs.com/en-US/avera-careers/job/Spirit-Lake-IA/Registered-Nurse--RN----Emergency-Department_R-260032266) |
 | RN - FT Rotating - Med Surg Tele 3C, Center City | Jefferson Health | Philadelphia, PA |  | 2026-12-01 | [Apply](https://jeffersonhealth.wd5.myworkdayjobs.com/en-US/ThomasJeffersonExternal/job/Philadelphia-PA/RN---FT-Rotating---Med-Surg-Tele-3C--Center-City_REQ-0039100-2) |
 | RN Field Care Manager Nurse | Humana | 15 Locations |  | 2026-12-01 | [Apply](https://humana.wd5.myworkdayjobs.com/en-US/Humana_External_Career_Site/job/Detroit-MI/RN-Field-Care-Manager-Nurse_R-432279) |
+| Vocational Nurse-Licensed | SunCloud Health | Los Angeles, CA, US |  | 2026-11-30 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fe48f5fe-3ab2-456b-8a56-30904789c101&ccId=19000101_000001&jobId=592908&lang=en_US&source=CC2) |
 | RN ENDOSCOPY | UT Southwestern Medical Center | Dallas, TX, US |  | 2026-11-30 | [Apply](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=260000N8&lang=en) |
 | Ambulatory RN - Neurology | UT Southwestern Medical Center | Dallas, TX, US |  | 2026-11-30 | [Apply](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=990563&lang=en) |
 | RN Abdominal Transplant Med/Surg PT Day | UT Southwestern Medical Center | Dallas, TX, US |  | 2026-11-30 | [Apply](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=972510&lang=en) |
@@ -103,7 +141,6 @@ For RNs, LPNs, NPs, and more, this list is a fresh slice of nursing jobs taken f
 | Certified Nursing Assistance (CNA) Cardiac Telemetry / Day Shift | Iredell Memorial Hospital Incorporated | Statesville, NC |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4696442) |
 | Certified Nursing Assistance (CNA) Cardiac Telemetry / Night Shift | Iredell Memorial Hospital Incorporated | Statesville, NC |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4696453) |
 | Registered Nurse (RN) Medical Telemetry/Peds/GYN / Day Shift | Iredell Memorial Hospital Incorporated | Statesville, NC |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4697185) |
-| Nurse Care Navigator I | sanabenefits | Remote | $90k-105k/yr | 2026-11-30 | [Apply](https://jobs.lever.co/sanabenefits/3329a77c-6ded-4604-afec-521bd5ec9221) |
 | Nurse Practitioner | Healing Partners | Rockford, IL, United States |  | 2026-11-30 | [Apply](https://jobs.jobvite.com/healing-partners/job/oVS8Afwf) |
 | LVN - FT - H | pacs |  |  | 2026-11-30 | [Apply](https://pacs.wd108.myworkdayjobs.com/en-US/pacs/job/San-Diego-Post-Acute/LVN---FT---H_JR191655) |
 | Wellness Nurse Manager 7am-7pm $32-39.50 (Full Time) | Vitalia Highland Heights | Highland Heights, OH, United States |  | 2026-11-30 | [Apply](https://jobs.jobvite.com/hudsongrandeseniorliving/job/okI9Bfww) |
@@ -122,14 +159,9 @@ For RNs, LPNs, NPs, and more, this list is a fresh slice of nursing jobs taken f
 | Registered Nurse - PRN (Nights) | SeniorLifestyle1 | Colorado Springs, CO, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/SeniorLifestyle1/744000164393251) |
 | Nurse Practitioner / Physician Assistant | SaludFamilyHealthCenters | Fort Collins, CO, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000164399219) |
 | Nurse Practitioner / Physician Assistant | SaludFamilyHealthCenters | Fort Morgan, CO, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000164399469) |
-| Physician Assistant or Acute Care Nurse Practitioner - Cardiac Surgery Full Tim... | Northwestern Memorial Healthcare | Chicago, IL, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164394839) |
-| Registered Nurse PACU Full Time Mid Shift | Northwestern Memorial Healthcare | Palos Heights, IL, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164396969) |
 | Care Manager, RN (West Hartford, CT / Field-based) | freedomcare | Hartford, CT |  | 2026-11-30 | [Apply](https://freedomcare.com/jobs/8217036003?gh_jid=8217036003) |
 | Mobile Crisis Licensed Vocational Nurse (LVN) / Licensed Psychiatric Technician... | crestwoodcareers | Napa, California, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/crestwoodcareers/jobs/8219975003) |
 | Best Place to be a Nurse! Weekly TOP Pay/Flex Schedules & Work Where You're Fam... | choosebettercare | Lillington, NC |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/choosebettercare/jobs/4526691009) |
-| Weekend Admissions, Registered Nurse | bayada | Charleston, SC 29401 / 32.779420598 / -79.935943508 |  | 2026-11-30 | [Apply](https://jobs.bayada.com/en/jobs?gh_jid=8966084002) |
-| RN Nurse Manager, Pediatric & Adult Home Care | bayada | Timonium, MD 21093 / 39.441526958 / -76.636479155 |  | 2026-11-30 | [Apply](https://jobs.bayada.com/en/jobs?gh_jid=8965982002) |
-| Registered Nurse, RN - Home Health | bayada | Tucson, AZ 85704 / 32.332069595 / -110.98446586 |  | 2026-11-30 | [Apply](https://jobs.bayada.com/en/jobs?gh_jid=8966185002) |
 | Nurse Care Manager | nest-health | Remote, Arizona |  | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/nest-health/401a1931-5a62-4fa2-bdc7-12e07c688292) |
 | Senior Manager, UM Inpatient (Hybrid Remote / California LVN / RN Required) | alignmenthealthcare | Anywhere in the U.S. |  | 2026-11-30 | [Apply](https://alignmenthealthcare.wd12.myworkdayjobs.com/en-US/ahc_external/job/Anywhere-in-the-US/Senior-Manager--UM-Inpatient--Hybrid-Remote---California-LVN---RN-Required-_R2810) |
 | Registered Nurse Oncology Infusion - Corpus Christi | aoncology | US-TX-Corpus Christi |  | 2026-11-30 | [Apply](https://aoncology.wd12.myworkdayjobs.com/en-US/aoncology_careers/job/US-TX-Corpus-Christi/Registered-Nurse-Oncology-Infusion---Corpus-Christi_JR7687) |
@@ -139,28 +171,16 @@ For RNs, LPNs, NPs, and more, this list is a fresh slice of nursing jobs taken f
 | Registered Nurse, WAR, Medical Surgical, Full time, Third Shift | valleyhealthlink | Berkeley Springs, WV |  | 2026-11-30 | [Apply](https://valleyhealthlink.wd115.myworkdayjobs.com/en-US/valleyhealthcareers/job/Berkeley-Springs-WV/Registered-Nurse--WAR--Medical-Surgical--Full-time--Third-Shift_JR110070) |
 | Licensed Practical Nurse - Urgent Care - Martinsburg - Full Time | valleyhealthlink | Winchester, VA |  | 2026-11-30 | [Apply](https://valleyhealthlink.wd115.myworkdayjobs.com/en-US/valleyhealthcareers/job/Winchester-VA/Licensed-Practical-Nurse---Urgent-Care---Martinsburg---Full-Time_JR110072) |
 | Registered Nurse - Trauma Center - Full Time | gmh | Main Grady Campus (Downtown Atlanta) |  | 2026-11-30 | [Apply](https://gmh.wd12.myworkdayjobs.com/en-US/external_careers/job/Main-Grady-Campus-Downtown-Atlanta/Registered-Nurse---Trauma-Center---Full-Time_R26001892) |
-| Charge Nurse - Surgery Trauma - Full-time day | gmh | Main Grady Campus (Downtown Atlanta) |  | 2026-11-30 | [Apply](https://gmh.wd12.myworkdayjobs.com/en-US/external_careers/job/Main-Grady-Campus-Downtown-Atlanta/Charge-Nurse---Surgery-Trauma---Full-time-day_R26005176-1) |
-| Registered Nurse (RN) - Middletown Emergency Department - 7 a - 7p - Part Time... | christianacare | Middletown, DE |  | 2026-11-30 | [Apply](https://christianacare.wd5.myworkdayjobs.com/en-US/cchs/job/Middletown-DE/Registered-Nurse--RN----Middletown-Emergency-Department---7-a---7p---Part-Time----Weekends_JR95053) |
-| Registered Nurse (RN) - Middletown ED - Day/Evening - Part Time | christianacare | Middletown, DE |  | 2026-11-30 | [Apply](https://christianacare.wd5.myworkdayjobs.com/en-US/cchs/job/Middletown-DE/Registered-Nurse--RN----Middletown-ED---Day-Evening---Part-Time_JR95054) |
 | Nurse Practitioner-Physician Assistant - Float - Sign On Bonus | gohealthuc | Torrington - Torrington, CT |  | 2026-11-30 | [Apply](https://gohealthuc.wd12.myworkdayjobs.com/en-US/external/job/Torrington---Torrington-CT/Nurse-Practitioner-Physician-Assistant---Float---Sign-On-Bonus_JR113380-1) |
-| Physician Assistant or Nurse Practitioner | gohealthuc | 2 Locations |  | 2026-11-30 | [Apply](https://gohealthuc.wd12.myworkdayjobs.com/en-US/external/job/Robinson-Township---Mckees-Rocks-PA/Physician-Assistant-or-Nurse-Practitioner_JR113379) |
-| Nurse Practitioner or Physician Assistant Per Diem | gohealthuc | Middletown - Middletown, CT |  | 2026-11-30 | [Apply](https://gohealthuc.wd12.myworkdayjobs.com/en-US/external/job/Middletown---Middletown-CT/Nurse-Practitioner-or-Physician-Assistant-Per-Diem_JR113381-1) |
 | RN I | carilionclinic | Roanoke, Virginia |  | 2026-11-30 | [Apply](https://carilionclinic.wd12.myworkdayjobs.com/en-US/external_careers/job/Roanoke-Virginia/RN-I_R162978) |
-| Registered Nurse RN - NICU - Nights | carilionclinic | Roanoke, Virginia |  | 2026-11-30 | [Apply](https://carilionclinic.wd12.myworkdayjobs.com/en-US/external_careers/job/Roanoke-Virginia/Registered-Nurse-RN---NICU---Nights_R161666) |
 | Registered Nurse, Neonatal ICU, 36 Hours (Days/Nights) | bmc | 2 Locations |  | 2026-11-30 | [Apply](https://bmc.wd1.myworkdayjobs.com/en-US/bmc/job/Boston/Registered-Nurse--Neonatal-ICU--36-Hours--Days-Nights-_52120) |
-| Registered Nurse (RN) - Med Surg Oncology - Anderson Hospital | easyservice | Cincinnati, OH |  | 2026-11-30 | [Apply](https://easyservice.wd5.myworkdayjobs.com/en-US/mercyhealthcareers/job/Cincinnati-OH/Registered-Nurse--RN----Med-Surg-Oncology---Anderson-Hospital_R293790-1) |
-| RN ICU PT Days | bhs | New Albany, IN |  | 2026-11-30 | [Apply](https://bhs.wd1.myworkdayjobs.com/en-US/careers/job/New-Albany-IN/RN-ICU-PT-Days_R26107414) |
-| Emergency Department RN Weekend Only 1P-1A | bhs | New Albany, IN |  | 2026-11-30 | [Apply](https://bhs.wd1.myworkdayjobs.com/en-US/careers/job/New-Albany-IN/Emergency-Department-RN-Part-Time-9A-9P_R26107982) |
-| Registered Nurse (RN), Licensed Practical Nurse (LPN), or Certified Medical Ass... | Avera Health | Granite Falls, MN |  | 2026-11-30 | [Apply](https://avera.wd5.myworkdayjobs.com/en-US/avera-careers/job/Granite-Falls-MN/Registered-Nurse--RN---Licensed-Practical-Nurse--LPN---or-Certified-Medical-Assistant--MA---Clinic_R-260032246) |
 | Hospice Admissions Registered Nurse / RN (Weekends) | missionhealthcare | Murrieta,CA |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/missionhealthcare/jobs/4502907009) |
 | Home Infusion Nurse | luxinfusion | Rochester, New York, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/luxinfusion/jobs/4526431009) |
 | Home Infusion Nurse | luxinfusion | Long Island, New York, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/luxinfusion/jobs/4526415009) |
 | Home Infusion Nurse | luxinfusion | Buffalo, New York, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/luxinfusion/jobs/4526441009) |
 | Director of Nursing | SpectrumRetirementCommunities | Ellisville, MO, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/SpectrumRetirementCommunities/3743990017134646) |
 | Nurse Practitioner / Physician Assistant | SaludFamilyHealthCenters | Trinidad, CO, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000164386780) |
-| Registered Nurse - OB/Maternity - Day Shift | Munson Healthcare | Gaylord, Michigan, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017135706) |
-| Registered Nurse - OB/Maternity - Night Shift | Munson Healthcare | Gaylord, Michigan, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017135074) |
-| Urology Nurse Practitioner (NP) or Physician Assistant (PA) | Munson Healthcare | Gaylord, Michigan, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017138256) |
+| Nurse Practitioner | ultrahealthproviders | Batavia, OH | $200-300/day | 2026-11-30 | [Apply](https://jobs.lever.co/ultrahealthproviders/7a67d26f-e1b4-4338-9009-47006c1f42e8) |
 | Registered Nurse (RN) - Urgent Care | convenientmd | Keene, New Hampshire, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/convenientmd/jobs/5496814008) |
 | New Grad - Family Nurse Practitioner (FNP) - Urgent Care | convenientmd | Concord, New Hampshire, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/convenientmd/jobs/5496518008) |
 | Licensed Practical Nurse (LPN) - Urgent Care | convenientmd | Keene, New Hampshire, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/convenientmd/jobs/5496809008) |
@@ -177,34 +197,14 @@ For RNs, LPNs, NPs, and more, this list is a fresh slice of nursing jobs taken f
 | Licensed Practical Nurse (LPN), Ortho Trauma/Amputee, Full-time, Night Shift | maryfreebed | Grand Rapids, MI |  | 2026-11-30 | [Apply](https://maryfreebed.wd12.myworkdayjobs.com/en-US/mfb/job/Grand-Rapids-MI/Licensed-Practical-Nurse--LPN---Ortho-Trauma-Amputee--Full-time--Night-Shift_JB103608) |
 | Lead Remote Home Monitoring Nurse | WVU Medicine | Peak Health Building - WVUHS Suite 400 |  | 2026-11-30 | [Apply](https://wvumedicine.wd1.myworkdayjobs.com/en-US/WVUH/job/Peak-Health-Building---WVUHS-Suite-400/Lead-Remote-Home-Monitoring-Nurse_JR26-51057) |
 | Remote Home Monitoring Nurse | WVU Medicine | Peak Health Building - WVUHS Suite 400 |  | 2026-11-30 | [Apply](https://wvumedicine.wd1.myworkdayjobs.com/en-US/WVUH/job/Peak-Health-Building---WVUHS-Suite-400/Remote-Home-Monitoring-Nurse_JR26-51054) |
-| RN Med Surg Trauma FT Night Abington | Jefferson Health | Montgomery County, PA |  | 2026-11-30 | [Apply](https://jeffersonhealth.wd5.myworkdayjobs.com/en-US/ThomasJeffersonExternal/job/Montgomery-County-PA/RN-Med-Surg-Trauma-FT-Day-Abington_REQ-0038071-1) |
 | RN, Registered Nurse Home Health | vitalcaringgroup | Stillwater, Oklahoma, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/vitalcaringgroup/jobs/4511017009) |
 | Wound Care Nurse LVN – Regional Liaison | skilledwoundcare | Sacramento, CA |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/skilledwoundcare/jobs/8219395003) |
 | On Call Nurse | luminaryhospice | Columbus, Ohio |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/luminaryhospice/jobs/5496248008) |
-| Registered Nurse New Graduate Medical Cardiac PCU | bannerhealth | BUMC Phoenix (1111 E McDowell Rd) |  | 2026-11-30 | [Apply](https://bannerhealth.wd108.myworkdayjobs.com/en-US/careers/job/BUMC-Phoenix-1111-E-McDowell-Rd/Registered-Nurse-New-Graduate-Medical-Cardiac-PCU_R4462224) |
-| Registered Nurse - PT Nights - L&D - Jefferson Einstein Montgomery | Jefferson Health | Montgomery County, PA |  | 2026-11-30 | [Apply](https://jeffersonhealth.wd5.myworkdayjobs.com/en-US/ThomasJeffersonExternal/job/Montgomery-County-PA/Registered-Nurse---PT-Nights---L-D---Jefferson-Einstein-Montgomery_REQ-0038898) |
 | Licensed Vocational Nurse (On-Call; AM shift; Unit: G4) | sanfranciscocampusforjewishliving | 302 Silver Ave. San Francisco, CA 94112 |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/sanfranciscocampusforjewishliving/jobs/4458567009) |
 | Licensed Vocational Nurse K1 | sanfranciscocampusforjewishliving | 302 Silver Ave. San Francisco, CA 94112 |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/sanfranciscocampusforjewishliving/jobs/4504197009) |
 | Registered Nurses RN | otterbein | Marblehead, Ohio |  | 2026-11-29 | [Apply](https://boards.greenhouse.io/otterbein/jobs/8218912003?gh_jid=8218912003) |
 | LPN- 2nd shift | harmonyseniorservices | Martinsburg, West Virginia |  | 2026-11-29 | [Apply](https://harmonyseniorservices.wd108.myworkdayjobs.com/en-US/harmony_careers/job/Martinsburg-West-Virginia/LPN--2nd-shift_JR-005470) |
 | Staff Nurse - CVICU- FT- Days @ LHAAMC | luminishealth | Annapolis, MD |  | 2026-11-29 | [Apply](https://boards.greenhouse.io/luminishealth/jobs/5476782008?gh_jid=5476782008) |
-| Registered Nurse Specialist - Detroit | americanredcross | Lansing, MI |  | 2026-11-29 | [Apply](https://americanredcross.wd1.myworkdayjobs.com/en-US/american_red_cross_careers/job/Lansing-MI/Registered-Nurse-Specialist---Detroit_RC92675) |
-| Dispensing Nurse | Bayview Hunters Point Foundation | San Francisco, CA |  | 2026-11-28 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695926) |
-| Unit Manager - RN/LPN | TheracareINC | Hope, IN, US |  | 2026-11-28 | [Apply](https://jobs.smartrecruiters.com/TheracareINC/744000164132679) |
-| RN / LPN - Nurse | TheracareINC | Hope, IN, US |  | 2026-11-28 | [Apply](https://jobs.smartrecruiters.com/TheracareINC/744000164132684) |
-| RN / LPN - Weekend Option | TheracareINC | Logansport, IN, US |  | 2026-11-28 | [Apply](https://jobs.smartrecruiters.com/TheracareINC/744000164132919) |
-| Registered Nurse, Pediatric Intensive Care Unit, 36 Hours (Days/Nights) | bmc | Boston |  | 2026-11-28 | [Apply](https://bmc.wd1.myworkdayjobs.com/en-US/bmc/job/Boston/Registered-Nurse--Pediatric-Intensive-Care-Unit--36-Hours--Days-Nights-_50835) |
-| MDS Care Plan Coordinator RN | Ignite Medical Resorts | McHenry, IL |  | 2026-11-27 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695370) |
-| Registered Nurse (RN) | PCM DASHBOARD | Pottsville, PA |  | 2026-11-27 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695381) |
-| Licensed Practical Nurse (LPN) | PCM DASHBOARD | Pottsville, PA |  | 2026-11-27 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695382) |
-| Licensed Practical Nurse (LPN) | PCM DASHBOARD | Lords Valley, PA |  | 2026-11-27 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695384) |
-| Registered Nurse (RN) / Licensed Vocational Nurse (LVN) – Pediatric Home Health | Angels of Care Pediatric Home Health | Sarasota, FL, United States |  | 2026-11-27 | [Apply](https://jobs.jobvite.com/angelsofcare/job/oEr9Bfwz) |
-| LPN / RN Pediatric Home Health Nurse | Angels of Care Pediatric Home Health | Valrico, FL, United States |  | 2026-11-27 | [Apply](https://jobs.jobvite.com/angelsofcare/job/oFr9BfwA) |
-| Licensed Practical Nurse (LPN) / Registered Nurse (RN) – Private Duty Pediatric... | Angels of Care Pediatric Home Health | Simpsonville, SC, United States |  | 2026-11-27 | [Apply](https://jobs.jobvite.com/angelsofcare/job/oZs9BfwV) |
-| Contract Nurse - Part Time | Father Heart Street Ministry | Oregon City, OR |  | 2026-11-27 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3620791) |
-| Licensed Practical Nurse | HELIA HEALTHCARE | EFFINGHAM, IL |  | 2026-11-27 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4415200) |
-| Pre-Op / PACU - Registered Nurse | The Orthopedic Institute of Pennsylvania | Camp Hill, PA |  | 2026-11-27 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3210594) |
-| Registered Nurse (RN), Psych Unit DH, Nights | Danbury Hospital | Danbury, CT, United States |  | 2026-11-27 | [Apply](https://jobs.jobvite.com/nuvance/job/oVgDAfw8) |
 <!-- JOBS_TABLE_END -->
 
 <details>
@@ -236,7 +236,7 @@ For RNs, LPNs, NPs, and more, this list is a fresh slice of nursing jobs taken f
 
 </div>
 
-Install the free JobHacki Chrome extension and sign in with a free JobHacki account to browse all 1.5M+ listings. Explore roles that match your interests.
+Install the free JobHacki Chrome extension and sign in with a free JobHacki account to browse all 1.6M+ listings. Explore roles that match your interests.
 
 ---
 
