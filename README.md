@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>15,537</h3><sub>open nursing jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-01</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>15,167</h3><sub>open nursing jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-02</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-12-02 00:18 UTC</sub>
+<sub>Snapshot 2026-12-02 04:18 UTC</sub>
 
 </div>
 
@@ -50,15 +50,17 @@ For RNs, LPNs, NPs, and more, this list is a fresh slice of nursing jobs taken f
 
 ## Open jobs
 
-**15,537 open nursing jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-02 00:18 UTC.** Apply links go to the employer's career page or hiring system.
+**15,167 open nursing jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-02 04:18 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Aged Care Open Day / Registered Nurses, Nursing Assistants & Housekeeping / Cle... | estiahealth | Cleveland |  | 2026-12-02 | [Apply](https://estiahealth.wd105.myworkdayjobs.com/en-US/estia_health_careers/job/Cleveland/Aged-Care-Open-Day---Registered-Nurses--Nursing-Assistants---Housekeeping---Cleveland_23856) |
+| Registered Nurse, ICU/CCU, FT Nights | Vassar Brothers Medical Center | Poughkeepsie, NY, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/nuvance/job/onc4AfwX) |
+| Registered Nurse | Vassar Brothers Medical Center | Poughkeepsie, NY, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/nuvance/job/ooX9BfwP) |
+| Registered Nurse | Vassar Brothers Medical Center | Poughkeepsie, NY, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/nuvance/job/olW9BfwL) |
+| Nurse Practitioner/ Physician Assistant - $2,000 Sign-On Bonus | steadfasthealth | Shaker Heights, Ohio |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/steadfasthealth/jobs/5498546008) |
 | Psychiatric Mental Health Nurse Practitioner (PMHNP) | DNA Comprehensive Therapy Services | Chesapeake, VA |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3748470) |
-| Home Infusion Nurse | InfuCare Rx | Gap, PA, US |  | 2026-12-01 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1a3f5ce2-c4d8-470d-91ac-d9193526ba9f&ccId=19000101_000001&jobId=576634&lang=en_US&source=CC2) |
-| Home Infusion Nurse | InfuCare Rx | Lancaster, PA, US |  | 2026-12-01 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1a3f5ce2-c4d8-470d-91ac-d9193526ba9f&ccId=19000101_000001&jobId=566367&lang=en_US&source=CC2) |
-| Home Infusion Nurse | InfuCare Rx | Millersville, PA, US |  | 2026-12-01 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1a3f5ce2-c4d8-470d-91ac-d9193526ba9f&ccId=19000101_000001&jobId=576636&lang=en_US&source=CC2) |
 | Part-Time Pediatric Nurse Practitioner | upwardhealth | Chicago, Illinois |  | 2026-12-01 | [Apply](https://upwardhealth.com/jobs/apply/?gh_jid=4526891009) |
 | Full Time Licensed Vocational Nurse, LVN (AM) | silverado | Encinitas, California |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/silverado/jobs/5313602007) |
 | Certified Nurse Assistant (Per Diem/On-Call; Friday/Saturday or Saturday/Sunday... | sanfranciscocampusforjewishliving | 302 Silver Ave. San Francisco, CA 94112 |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/sanfranciscocampusforjewishliving/jobs/4504227009) |
@@ -74,9 +76,6 @@ For RNs, LPNs, NPs, and more, this list is a fresh slice of nursing jobs taken f
 | Registered Nurse-Float Pool Part Time Nights Sign On Bonus Eligible | Northwestern Memorial Healthcare | Lake Forest, IL, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164648474) |
 | Registered Nurse-Float Pool Full Time Nights Sign On Bonus Eligible | Northwestern Memorial Healthcare | Lake Forest, IL, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164648157) |
 | Physician Assistant or Acute Care Nurse Practitioner-Electrophysiology Full Tim... | Northwestern Memorial Healthcare | Chicago, IL, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164649009) |
-| Psychiatric Nurse Practitioner (PMHNP) - Child/Adolescent | lifestance | Columbia, SC |  | 2026-12-01 | [Apply](https://jobs.lever.co/lifestance/f92fe0a8-cf4f-44f4-a46a-79a49ba94dda) |
-| Psychiatric Nurse Practitioner (PMHNP) | lifestance | Windsor, CO | $144k-276k/yr | 2026-12-01 | [Apply](https://jobs.lever.co/lifestance/f64dbef8-f586-4359-87ee-de966e20e97c) |
-| Psychiatric Nurse Practitioner (PMHNP) | lifestance | Exeter, NH |  | 2026-12-01 | [Apply](https://jobs.lever.co/lifestance/e16e2cf8-c392-49ef-a248-2bedc9dadaef) |
 | RN - Pediatric Nurse | bayada | Conway, SC 29526 / 33.839692586 / -78.999139657 |  | 2026-12-01 | [Apply](https://jobs.bayada.com/en/jobs?gh_jid=8967510002) |
 | Registered Nurse, (RN) - Home Health Visits | bayada | Charlotte, NC 28208 / 35.237533579 / -80.89473025 |  | 2026-12-01 | [Apply](https://jobs.bayada.com/en/jobs?gh_jid=8967606002) |
 | Registered Nurse, RN - Home Health | bayada | Greenville, SC 29602 / 34.854054 / -82.407847 |  | 2026-12-01 | [Apply](https://jobs.bayada.com/en/jobs?gh_jid=8967726002) |
@@ -102,6 +101,10 @@ For RNs, LPNs, NPs, and more, this list is a fresh slice of nursing jobs taken f
 | Nurse Practitioner, Bureau of Public Health Clinics | City of New York | New York City, NY, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017148496) |
 | TeleHealth RN - Per DIem | welbehealth | Remote, USA |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/welbehealth/jobs/8965479002) |
 | Licensed Vocational Nurse/Licensed Practical Nurse (LVN/LPN) | welbehealth | Carson, CA, USA |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/welbehealth/jobs/8958923002) |
+| Nurse Midwife | Nuvance Health Med Practice PC | Rhinebeck, NY, United States |  | 2026-11-30 | [Apply](https://jobs.jobvite.com/nuvance/job/oa08AfwC) |
+| Staff Nurse - Emergency Dept. | Community First Medical Center | Chicago, IL |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4698619) |
+| Resident Care Manager RN | Portland of Cascadia, LLC | Portland, OR |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4698165) |
+| Licensed Practical Nurse | Portland of Cascadia, LLC | Portland, OR |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4698323) |
 | Registered Nurse | Mattapan Community Health Center Inc | Boston, MA |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4697608) |
 | Home Health Registered Nurse (RN) | Dover Health | St. Louis, MO |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4697427) |
 | SNF - RN Wound Nurse | Orlando Senior Health Network | Orlando, FL |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4697419) |
@@ -202,9 +205,6 @@ For RNs, LPNs, NPs, and more, this list is a fresh slice of nursing jobs taken f
 | Nurse Practitioner - Experience with Family Medicine Required | Primary Health Solutions | Hamilton, OH |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693887) |
 | Phone Triage RN | Hudson Valley Cardiovascular | Poughkeepsie, NY, United States |  | 2026-11-25 | [Apply](https://jobs.jobvite.com/nuvance/job/oeR7Afww) |
 | Registered Nurse (F/T) Days - Operating Room | Putnam Hospital Center | Carmel, NY, United States |  | 2026-11-25 | [Apply](https://jobs.jobvite.com/nuvance/job/o8BTAfwW) |
-| Nurse Care Manager | Aroostook Mental Health Services, Inc. | Marshfield, ME |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693333) |
-| ASC Registered Nurse - PACU | Tri State Urologic Services | Cincinnati, OH |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4685844) |
-| Nursing Staff - (CNA CMA, LPN) - CCBHC clinic | Family Health Services Corporation | Twin Falls, ID |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693744) |
 <!-- JOBS_TABLE_END -->
 
 <details>
