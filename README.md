@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>16,801</h3><sub>open nursing jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-02</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>16,838</h3><sub>open nursing jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-02</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-12-02 12:18 UTC</sub>
+<sub>Snapshot 2026-12-02 16:19 UTC</sub>
 
 </div>
 
@@ -50,20 +50,31 @@ For RNs, LPNs, NPs, and more, this list is a fresh slice of nursing jobs taken f
 
 ## Open jobs
 
-**16,801 open nursing jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-02 12:18 UTC.** Apply links go to the employer's career page or hiring system.
+**16,838 open nursing jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-02 16:19 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| RN, Registered Nurse Home Health | vitalcaringgroup | Temple, Texas, United States |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/vitalcaringgroup/jobs/4484384009) |
+| Floor Nurse, RN or LPN | TheracareINC | Garrett, IN, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/TheracareINC/744000164816871) |
+| RN / LPN - Weekend Option (Day Shift) | TheracareINC | Garrett, IN, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/TheracareINC/744000164818913) |
+| Evening Unit Manager - RN/LPN | TheracareINC | Garrett, IN, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/TheracareINC/744000164815915) |
+| Piercing Studio Nurse | heyrowan | Somerville, MA |  | 2026-12-02 | [Apply](https://jobs.lever.co/heyrowan/d708b7a6-5816-4609-9c78-131349237a06) |
+| Registered Nurse CDH Operating Room Full-time Rotating | Northwestern Memorial Healthcare | Winfield, IL, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164812149) |
+| Registered Nurse-Emergency Services In House Registry Nights | Northwestern Memorial Healthcare | Grayslake, IL, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164829773) |
+| Registered Nurse-Emergency Services In House Registry Evenings | Northwestern Memorial Healthcare | Grayslake, IL, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164828117) |
+| Registered Nurse - ICU/CCU - Night Shift | Munson Healthcare | Cadillac, Michigan, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017184086) |
+| Nurse Manager - Assistive Care | bayada | Worcester, MA 01601 / 42.26281 / -71.802465 |  | 2026-12-02 | [Apply](https://jobs.bayada.com/en/jobs?gh_jid=8967093002) |
+| Research Nurse | Axle | Bethesda, MD |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/axle/jobs/5308701007) |
 | Remote Psychiatric Mental Health Nurse Practitioner (PMHNP) - Colorado | prosperhealth | Remote |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/prosperhealth/jobs/5314042007) |
 | Aged Care Open Day / Registered Nurses, Nursing Assistants & Housekeeping / Cle... | estiahealth | Cleveland |  | 2026-12-02 | [Apply](https://estiahealth.wd105.myworkdayjobs.com/en-US/estia_health_careers/job/Cleveland/Aged-Care-Open-Day---Registered-Nurses--Nursing-Assistants---Housekeeping---Cleveland_23856) |
+| Registered Nurse, General | WebMD | United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/webmd/job/oku8Afwg) |
 | Wellness Nurse Manager 7am-7pm $32-45.50 (Part Time) | Rushwood Senior Living | Wichita, KS, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/rushwood-senior-living/job/oA4aBfw9) |
 | Assistant Nurse Manager Operating Room | UT Southwestern Medical Center | Dallas, TX, US |  | 2026-12-01 | [Apply](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=260000N9&lang=en) |
 | Registered Nurse - Texas Behavioral Health Center | UT Southwestern Medical Center | Dallas, TX, US |  | 2026-12-01 | [Apply](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=260000N5&lang=en) |
 | Registered Nurse (RN) - Wound Care Center | Northwell Health | Huntington, Suffolk, United States |  | 2026-12-01 | [Apply](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/205144) |
 | Registered Nurse (RN) - Mixed Medical (Residency) | Northwell Health | Mount Kisco, Westchester, United States |  | 2026-12-01 | [Apply](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/204829) |
 | Registered Nurse (RN) - Cardio/Pulmonary/Residency | Northwell Health | Mount Kisco, Westchester, United States |  | 2026-12-01 | [Apply](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/204804) |
-| Psychiatric Mental Health Nurse Practitioner | ultrahealthproviders | Evansville, IN | $200-300/day | 2026-12-01 | [Apply](https://jobs.lever.co/ultrahealthproviders/5bd6ca73-9e54-4a6b-9b17-7b2f06093aee) |
 | Registered Nurse (RN) – Community Based Nursing | Ability Beyond | Bristol, CT, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/abilitybeyondcareers/job/onZaBfwR) |
 | Nurse Care Coordinator - North Charleston, SC | SPCP/Southeast Medical Group | North Charleston, SC |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4603535) |
 | Experienced Physician Assistant or Nurse Practitioner | SPCP/Southeast Medical Group | Warner Robins, GA |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4703268) |
@@ -91,25 +102,23 @@ For RNs, LPNs, NPs, and more, this list is a fresh slice of nursing jobs taken f
 | Infusion Registered Nurse (RN) | ivxhealth | Fort Worth, Texas, United States |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/ivxhealth/jobs/4513754009) |
 | Infusion Nurse Practitioner (NP) | ivxhealth | Southlake, Texas, United States |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/ivxhealth/jobs/4513742009) |
 | CCM RN - FT Days | cadencehealth | Remote |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/cadencehealth/jobs/4730595006) |
-| Registered Nurse-Float Pool Part Time Nights Sign On Bonus Eligible | Northwestern Memorial Healthcare | Lake Forest, IL, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164648474) |
-| Registered Nurse-Float Pool Full Time Nights Sign On Bonus Eligible | Northwestern Memorial Healthcare | Lake Forest, IL, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164648157) |
-| Physician Assistant or Acute Care Nurse Practitioner-Electrophysiology Full Tim... | Northwestern Memorial Healthcare | Chicago, IL, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164649009) |
 | RN - Pediatric Nurse | bayada | Conway, SC 29526 / 33.839692586 / -78.999139657 |  | 2026-12-01 | [Apply](https://jobs.bayada.com/en/jobs?gh_jid=8967510002) |
 | Registered Nurse, (RN) - Home Health Visits | bayada | Charlotte, NC 28208 / 35.237533579 / -80.89473025 |  | 2026-12-01 | [Apply](https://jobs.bayada.com/en/jobs?gh_jid=8967606002) |
-| Registered Nurse, RN - Home Health | bayada | Greenville, SC 29602 / 34.854054 / -82.407847 |  | 2026-12-01 | [Apply](https://jobs.bayada.com/en/jobs?gh_jid=8967726002) |
 | Registered Nurse - Emergency Services - Part Time (24 hours/week) - Nights | KittitasValleyHealthcare | Ellensburg, WA, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/KittitasValleyHealthcare/744000164646950) |
 | Primary Care Provider, Nurse Practitioner / Physician Assistant | welbehealth | Long Beach, CA, USA |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/welbehealth/jobs/8934026002) |
 | Registered Nurse Labor and Delivery | vailclinicincdbavailhealthhospital | Vail, Colorado, United States |  | 2026-12-01 | [Apply](https://www.vailhealth.org/careers/jobs/6275514004?gh_jid=6275514004) |
 | Part Time Licensed Practical Nurse, LPN (AM) | silverado | Bellevue, Washington |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/silverado/jobs/5312402007) |
 | Nurse Practitioner or Physician Assistant | optimalcare | Muskegon, MI |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/optimalcare/jobs/5497695008) |
+| Piercing Studio Nurse | heyrowan | Bridgewater, NJ |  | 2026-12-01 | [Apply](https://jobs.lever.co/heyrowan/d561a3df-9018-4efa-9ca4-5f68f14669c6) |
+| Piercing Studio Nurse | heyrowan | Jacksonville, FL |  | 2026-12-01 | [Apply](https://jobs.lever.co/heyrowan/8620ffa1-7d94-405b-ade4-e27c27ac0885) |
 | Ambulatory Infusion Center Nurse Practitioner | luxinfusion | Soldotna, Alaska, United States |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/luxinfusion/jobs/4525860009) |
 | Manager Nurse - Assisted Living/LPN or LVN | SeniorLifestyle1 | Atlanta, GA, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/SeniorLifestyle1/744000164603289) |
 | Registered Nurse - (PT-Nights-Wed&Sat) | SeniorLifestyle1 | Colorado Springs, CO, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/SeniorLifestyle1/744000164615579) |
 | Licensed Practical Nurse (LPN) - (Part Time) | SeniorLifestyle1 | Colorado Springs, CO, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/SeniorLifestyle1/744000164614632) |
+| Nurse Practitioner | guidestareldercare | Carthage, TX |  | 2026-12-01 | [Apply](https://jobs.lever.co/guidestareldercare/8c6a90d6-1946-45d1-9f78-07a45a346554) |
 | Registered Nurse - Psychiatric Urgent Care | Munson Healthcare | Traverse City, Michigan, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017157306) |
 | Registered Nurse C1 Inpatient Rehab - FT Night Shift - 36k Sign on bonus | Munson Healthcare | Traverse City, Michigan, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017162886) |
 | RN or LPN PRN Day | the858emily123program | 41 Perimeter Center East, Suite 250 Dunwoody, GA 30346 |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/the858emily123program/jobs/5496301008) |
-| Registered Nurse - Hospice | Munson Healthcare | Grayling, Michigan, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017151556) |
 | Care Coordinator, RN (SNBC) | bluestone | Brooklyn Park, MN |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/bluestone/jobs/4527138009) |
 | Certified Nurse Practitioner - all life span | aspirehealthalliance | Quincy, MA |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/aspirehealthalliance/jobs/4528564009) |
 | Enrolled Nurse / Cleveland | estiahealth | Cleveland |  | 2026-12-01 | [Apply](https://estiahealth.wd105.myworkdayjobs.com/en-US/estia_health_careers/job/Cleveland/Enrolled-Nurse---Cleveland_23845) |
@@ -152,7 +161,6 @@ For RNs, LPNs, NPs, and more, this list is a fresh slice of nursing jobs taken f
 | Home Infusion Nurse | luxinfusion | Long Island, New York, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/luxinfusion/jobs/4526415009) |
 | Director of Nursing | SpectrumRetirementCommunities | Ellisville, MO, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/SpectrumRetirementCommunities/3743990017134646) |
 | Nurse Practitioner / Physician Assistant | SaludFamilyHealthCenters | Trinidad, CO, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000164386780) |
-| Nurse Practitioner | ultrahealthproviders | Batavia, OH | $200-300/day | 2026-11-30 | [Apply](https://jobs.lever.co/ultrahealthproviders/7a67d26f-e1b4-4338-9009-47006c1f42e8) |
 | Registered Nurse (RN) - Urgent Care | convenientmd | Keene, New Hampshire, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/convenientmd/jobs/5496814008) |
 | New Grad - Family Nurse Practitioner (FNP) - Urgent Care | convenientmd | Concord, New Hampshire, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/convenientmd/jobs/5496518008) |
 | Licensed Practical Nurse (LPN) - Urgent Care | convenientmd | Keene, New Hampshire, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/convenientmd/jobs/5496809008) |
@@ -164,15 +172,11 @@ For RNs, LPNs, NPs, and more, this list is a fresh slice of nursing jobs taken f
 | Telehealth Registered Nurse - Sexual Health | openlooppartners | United States - Remote |  | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/openlooppartners/b0646be9-6192-417e-a174-90f2af336a33) |
 | RN | AsburyCommunities | Erie, PA, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/AsburyCommunities/744000164388868) |
 | Telehealth Family Nurse Practitioner - Eating Disorders (PST-Remote) | equip | Remote - USA | $110k-150k/yr | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/equip/69add376-ce00-4f3a-adad-e44e8e685743) |
-| RN, Registered Nurse Home Health | vitalcaringgroup | Stillwater, Oklahoma, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/vitalcaringgroup/jobs/4511017009) |
 | Wound Care Nurse LVN – Regional Liaison | skilledwoundcare | Sacramento, CA |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/skilledwoundcare/jobs/8219395003) |
 | On Call Nurse | luminaryhospice | Columbus, Ohio |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/luminaryhospice/jobs/5496248008) |
 | Registered Nurses RN | otterbein | Marblehead, Ohio |  | 2026-11-29 | [Apply](https://boards.greenhouse.io/otterbein/jobs/8218912003?gh_jid=8218912003) |
 | Staff Nurse - CVICU- FT- Days @ LHAAMC | luminishealth | Annapolis, MD |  | 2026-11-29 | [Apply](https://boards.greenhouse.io/luminishealth/jobs/5476782008?gh_jid=5476782008) |
 | Dispensing Nurse | Bayview Hunters Point Foundation | San Francisco, CA |  | 2026-11-28 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695926) |
-| Unit Manager - RN/LPN | TheracareINC | Hope, IN, US |  | 2026-11-28 | [Apply](https://jobs.smartrecruiters.com/TheracareINC/744000164132679) |
-| RN / LPN - Nurse | TheracareINC | Hope, IN, US |  | 2026-11-28 | [Apply](https://jobs.smartrecruiters.com/TheracareINC/744000164132684) |
-| RN / LPN - Weekend Option | TheracareINC | Logansport, IN, US |  | 2026-11-28 | [Apply](https://jobs.smartrecruiters.com/TheracareINC/744000164132919) |
 | Certified Registered Nurse Practitioner (CRNP) | The Wright Center Medical Group | Springville, PA |  | 2026-11-27 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695396) |
 | MDS Care Plan Coordinator RN | Ignite Medical Resorts | McHenry, IL |  | 2026-11-27 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695370) |
 | Registered Nurse (RN) | PCM DASHBOARD | Pottsville, PA |  | 2026-11-27 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695381) |
@@ -201,10 +205,6 @@ For RNs, LPNs, NPs, and more, this list is a fresh slice of nursing jobs taken f
 | Registered Nurse III, full time 2nd shift | Commonwealth of Massachusetts | Tewksbury, MA, US |  | 2026-11-27 | [Apply](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=2600085W&lang=en) |
 | Registered Nurse II, part time 1st shift | Commonwealth of Massachusetts | Tewksbury, MA, US |  | 2026-11-27 | [Apply](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=26000871&lang=en) |
 | RN Every Other Weekend Supervisor | Presbyterian Communities of South Carolina | Summerville, SC |  | 2026-11-27 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695779) |
-| Home Health Registered Nurse - Saginaw, MI | optimalcare | Saginaw, MI |  | 2026-11-27 | [Apply](https://job-boards.greenhouse.io/optimalcare/jobs/5495484008) |
-| Nurse Practitioner, Urgent Care | Jobs for Humanity | Houston, TX, US |  | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000163993349) |
-| Memory Care Nurse (RN) 12 Hour Shift | CLC of Liberty LLC | Liberty, MS |  | 2026-11-26 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/1635260) |
-| Wellness Nurse Manager 7pm-7am $35-40 (Full Time) | The Boulevard Senior Living-St Charles | St. Charles, MO, United States |  | 2026-11-26 | [Apply](https://jobs.jobvite.com/boulevardseniorliving/job/ocn9Bfw3) |
 <!-- JOBS_TABLE_END -->
 
 <details>
