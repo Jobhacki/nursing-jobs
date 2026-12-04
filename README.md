@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>17,021</h3><sub>open nursing jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-03</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>17,086</h3><sub>open nursing jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-04</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-12-04 00:19 UTC</sub>
+<sub>Snapshot 2026-12-04 04:19 UTC</sub>
 
 </div>
 
@@ -50,11 +50,19 @@ For RNs, LPNs, NPs, and more, this list is a fresh slice of nursing jobs taken f
 
 ## Open jobs
 
-**17,021 open nursing jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-04 00:19 UTC.** Apply links go to the employer's career page or hiring system.
+**17,086 open nursing jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-04 04:19 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Nurse- Star City | ADP employer e9c5e2aa | Star City, AR, US |  | 2026-12-04 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e9c5e2aa-f39b-4ed9-9041-9b89ecaf1720&ccId=19000101_000001&jobId=586263&lang=en_US&source=CC2) |
+| Registered Nurse-Glenview Infusion Part Time Days | Northwestern Memorial Healthcare | Glenview, IL, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000165163399) |
+| Hanford Registered Nurse (Nights & Weekends) | Anovaworks | Richland, WA |  | 2026-12-03 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4707776) |
+| Registered Nurse | Anovaworks | Kennewick, WA |  | 2026-12-03 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4709132) |
+| Aesthetic Nurse Practitioner | skinclique | Idaho |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/skinclique/jobs/4533516009) |
+| Aesthetic Nurse Practitioner | skinclique | Hawaii |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/skinclique/jobs/4533514009) |
+| Aesthetic Nurse Practitioner | skinclique | Florida |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/skinclique/jobs/4533504009) |
+| Certified Nurse Assistant (Part-Time, 32 hrs/week; NOC Shift; Unit: G3) | sanfranciscocampusforjewishliving | 302 Silver Ave. San Francisco, CA 94112 |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/sanfranciscocampusforjewishliving/jobs/4522979009) |
 | Veterinary Nursing Supervisor - Cambridge, MA | veterinaryemergencygroupst | Cambridge, Massachusetts, United States |  | 2026-12-03 | [Apply](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6279813004?gh_jid=6279813004) |
 | Nurse Practitioner or Physician Assistant Oncology Downtown LA | theoncologyinstitute | Los Angeles, California, United States |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/theoncologyinstitute/jobs/8221071003) |
 | Licensed Practical Nurses (LPN) - Otterbein Staffing Agency | otterbein | Union Township, Ohio |  | 2026-12-03 | [Apply](https://boards.greenhouse.io/otterbein/jobs/8223734003?gh_jid=8223734003) |
@@ -99,9 +107,8 @@ For RNs, LPNs, NPs, and more, this list is a fresh slice of nursing jobs taken f
 | Licensed Vocational Nurse (LVN) | airsculpt | Irvine, California, United States |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/airsculpt/jobs/8222810003) |
 | Licensed Practical Nurse (LPN) - Part-Time | airsculpt | Las Vegas, Nevada, United States |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/airsculpt/jobs/8222829003) |
 | Registered Nurse Case Manager - Contract $75/Hr | Northwell Health | Forest Hills, Queens, United States |  | 2026-12-03 | [Apply](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/205615) |
-| Registered Nurse - Med/Surg | ADP employer d852d76d | Wagoner, OK, US |  | 2026-12-02 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d852d76d-3c0a-405c-a524-0b0b0cd9ba85&ccId=19000101_000001&jobId=963508&lang=en_US&source=CC2) |
-| Registered Nurse - Mental Health Unit | ADP employer d852d76d | Wagoner, OK, US |  | 2026-12-02 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d852d76d-3c0a-405c-a524-0b0b0cd9ba85&ccId=19000101_000001&jobId=963509&lang=en_US&source=CC2) |
-| Licensed Practical Nurse - Mental Health | ADP employer d852d76d | Wagoner, OK, US |  | 2026-12-02 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d852d76d-3c0a-405c-a524-0b0b0cd9ba85&ccId=19000101_000001&jobId=963510&lang=en_US&source=CC2) |
+| REGISTERED NURSE FT | A-Team Solutions LLC | Houston, TX, US |  | 2026-12-02 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=eb23e9d0-0921-458b-9544-adc0f893a19b&ccId=19000101_000001&jobId=580847&lang=en_US&source=CC2) |
+| Registered Nurse | ADP employer e52b522e | Trumbull, CT, US |  | 2026-12-02 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e52b522e-9e47-4373-946a-7b30d3d0323e&ccId=19000101_000001&jobId=668599&lang=en_US&source=CC2) |
 | Registered Nurse PACU PRN | UT Southwestern Medical Center | Dallas, TX, US |  | 2026-12-02 | [Apply](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=260000IF&lang=en) |
 | Nurse Manager MICU - RN V | Commonwealth of Massachusetts | Boston, MA, US |  | 2026-12-02 | [Apply](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=2600081H&lang=en) |
 | Registered Nurse - Ambulatory Oncology | Northwell Health | Bay Shore, Suffolk, United States |  | 2026-12-02 | [Apply](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/205023) |
@@ -124,7 +131,6 @@ For RNs, LPNs, NPs, and more, this list is a fresh slice of nursing jobs taken f
 | Washington / Psychiatric Mental Health Nurse Practitioner – PMHNP – Telehealth... | joinaffect | Washington |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/joinaffect/jobs/5499521008) |
 | Registered Nurse-Same-Day-Surgery Part-Time | Northwestern Memorial Healthcare | Sandwich, IL, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164889296) |
 | Clinical Practice Specialist Registered Nurse Educator ICU Full-time Days | Northwestern Memorial Healthcare | DeKalb, IL, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164894829) |
-| Physician Assistant or Acute Care Nurse Practitioner - Cardiovascular Surgery,... | Northwestern Memorial Healthcare | McHenry, IL, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164897420) |
 | Clinic Nurse (RN/LPN) - Family Medicine Cle Elum - Part Time (16 hours/week) | KittitasValleyHealthcare | Ellensburg, WA, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/KittitasValleyHealthcare/744000164899529) |
 | Nurse Practitioner or Physician Assistant (Ponca City /Stillwater, OK) | ennoblecare | Stillwater, OK |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/ennoblecare/jobs/4733480006) |
 | Manager, Nursing | connectionshealthsolutions | Kirkland, Washington, United States |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/connectionshealthsolutions/jobs/4531631009) |
@@ -146,7 +152,9 @@ For RNs, LPNs, NPs, and more, this list is a fresh slice of nursing jobs taken f
 | Research Nurse | Axle | Bethesda, MD |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/axle/jobs/5308701007) |
 | Remote Psychiatric Mental Health Nurse Practitioner (PMHNP) - Colorado | prosperhealth | Remote |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/prosperhealth/jobs/5314042007) |
 | Aged Care Open Day / Registered Nurses, Nursing Assistants & Housekeeping / Cle... | estiahealth | Cleveland |  | 2026-12-02 | [Apply](https://estiahealth.wd105.myworkdayjobs.com/en-US/estia_health_careers/job/Cleveland/Aged-Care-Open-Day---Registered-Nurses--Nursing-Assistants---Housekeeping---Cleveland_23856) |
-| Wellness Nurse (PRN) | Experience Senior Living | Akron, Ohio, US |  | 2026-12-01 | [Apply](https://apply.workable.com/j/385414A3E0) |
+| Licensed Practical Nurse (LPN) | Illuminus | Menomonee Falls, WI |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4701026) |
+| Registered Nurse (RN) | Illuminus | Menomonee Falls, WI |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4701043) |
+| Registered Nurse (RN) | Illuminus | New Berlin, WI |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4701062) |
 | Licensed Practical Nurses | Generations at Applewood LLC | Matteson, IL |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4700512) |
 | LPN | ACCESS MEDICAL CLINIC | Brunswick, GA |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4700307) |
 | Registered Nurse | GEORGE SCHOOL | NEWTOWN, PA |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4700006) |
@@ -159,6 +167,7 @@ For RNs, LPNs, NPs, and more, this list is a fresh slice of nursing jobs taken f
 | Wellness Nurse Manager 7am-7pm $32-45.50 (Part Time) | Rushwood Senior Living | Wichita, KS, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/rushwood-senior-living/job/oA4aBfw9) |
 | Assistant Nurse Manager Operating Room | UT Southwestern Medical Center | Dallas, TX, US |  | 2026-12-01 | [Apply](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=260000N9&lang=en) |
 | Registered Nurse - Texas Behavioral Health Center | UT Southwestern Medical Center | Dallas, TX, US |  | 2026-12-01 | [Apply](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=260000N5&lang=en) |
+| Psychiatric Mental Health Nurse Practitioner | ultrahealthproviders | Evansville, IN | $200-300/day | 2026-12-01 | [Apply](https://jobs.lever.co/ultrahealthproviders/5bd6ca73-9e54-4a6b-9b17-7b2f06093aee) |
 | Registered Nurse (RN) – Community Based Nursing | Ability Beyond | Bristol, CT, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/abilitybeyondcareers/job/onZaBfwR) |
 | Nurse Care Coordinator - North Charleston, SC | SPCP/Southeast Medical Group | North Charleston, SC |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4603535) |
 | Experienced Physician Assistant or Nurse Practitioner | SPCP/Southeast Medical Group | Warner Robins, GA |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4703268) |
@@ -176,7 +185,6 @@ For RNs, LPNs, NPs, and more, this list is a fresh slice of nursing jobs taken f
 | Psychiatric Mental Health Nurse Practitioner (PMHNP) | DNA Comprehensive Therapy Services | Chesapeake, VA |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3748470) |
 | Part-Time Pediatric Nurse Practitioner | upwardhealth | Chicago, Illinois |  | 2026-12-01 | [Apply](https://upwardhealth.com/jobs/apply/?gh_jid=4526891009) |
 | Full Time Licensed Vocational Nurse, LVN (AM) | silverado | Encinitas, California |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/silverado/jobs/5313602007) |
-| Certified Nurse Assistant (Per Diem/On-Call; Friday/Saturday or Saturday/Sunday... | sanfranciscocampusforjewishliving | 302 Silver Ave. San Francisco, CA 94112 |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/sanfranciscocampusforjewishliving/jobs/4504227009) |
 | Licensed Practical Nurse (LPN) - Part-Time Day | northpointrecoveryholdingsllc | Meridian, ID |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/northpointrecoveryholdingsllc/jobs/5494972008) |
 | Travel Primary Care Nurse Practitioner/Physician’s Assistant | medelitellc | MA, ME & VT |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/medelitellc/jobs/5498144008) |
 | Primary Care Nurse Practitioner/Physician’s Assistant | medelitellc | Whitesboro, NY |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/medelitellc/jobs/5498224008) |
@@ -196,15 +204,7 @@ For RNs, LPNs, NPs, and more, this list is a fresh slice of nursing jobs taken f
 | Nurse Practitioner, Bureau of Public Health Clinics | City of New York | New York City, NY, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017148496) |
 | TeleHealth RN - Per DIem | welbehealth | Remote, USA |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/welbehealth/jobs/8965479002) |
 | Licensed Vocational Nurse/Licensed Practical Nurse (LVN/LPN) | welbehealth | Carson, CA, USA |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/welbehealth/jobs/8958923002) |
-| Licensed Practical Nurse | NCC Solutions, Inc | North Royalton, OH |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/1945976) |
-| Licensed Practical Nurse (LPN) Every weekend 2nd shift | Pleasant View Retirement Community | Manheim, PA |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4698321) |
-| Registered Nurse | Altus Community Healthcare | Kingwood, TX |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4696813) |
-| ASC Registered Nurse | Atlantic Vision Partners | Winchester, VA |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4698727) |
-| Licensed Practical Nurse - Night Shift ( 6:30p-6:30a Wed. - Sat.) | HarborChase | Plano, TX |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4697086) |
-| IR Registered Nurse | UROPARTNERS LLC | Spokane, WA |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4697052) |
-| Full-Time 7a-7p Staff Nurse | QSL Management | Little River, SC |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699071) |
-| Nurse Midwife | Nuvance Health Med Practice PC | Rhinebeck, NY, United States |  | 2026-11-30 | [Apply](https://jobs.jobvite.com/nuvance/job/oa08AfwC) |
-| Staff Nurse - Emergency Dept. | Community First Medical Center | Chicago, IL |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4698619) |
+| Registered Nurse | Estrella of Cascadia, LLC | Phoenix, AZ |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4697035) |
 <!-- JOBS_TABLE_END -->
 
 <details>
